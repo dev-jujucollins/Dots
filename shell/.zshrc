@@ -4,6 +4,11 @@
 # Consolidate all PATH modifications here (order matters: first = highest priority)
 export PATH="$HOME/.pyenv/bin:$HOME/bin:$HOME/.cargo/bin:$HOME/.local/bin:$HOME/go/bin:$HOME/.local/opt/go/bin:$PATH"
 
+# ============================================================================
+# Startup banner (must come after PATH: pokeget lives in ~/.cargo/bin)
+# ============================================================================
+pokeget psyduck --shiny --hide-name | fastfetch --file-raw -
+
 # Cache brew prefix for faster startup (avoid multiple calls)
 export HOMEBREW_PREFIX="${HOMEBREW_PREFIX:-/opt/homebrew}"
 BREW_PREFIX="$HOMEBREW_PREFIX"
@@ -96,7 +101,7 @@ alias ls="eza --icons"
 alias ll='ls -la'
 alias la='ls -la'
 alias lt='ls --tree'
-
+bindkey '^ ' autosuggest-accept   # Ctrl+Space accepts the suggestion
 # Python
 alias py=python3
 alias python=python3
@@ -109,12 +114,12 @@ alias ....='cd ../../..'
 # Utilities
 alias c='clear'
 alias copypath='pwd | pbcopy'
-alias ff='pokeget psyduck --hide-name | fastfetch --file-raw -'
+alias ff='pokeget psyduck --shiny --hide-name | fastfetch --file-raw -'
 alias cat='bat'
 alias grep='grep --color=auto'
 alias df='df -h'
 alias du='du -h'
-
+alias reload='source ~/.zshrc'
 # Git
 alias gone="git log --oneline"
 # Custom scripts

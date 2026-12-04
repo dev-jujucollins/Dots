@@ -14,7 +14,7 @@
         },
         {
             "type": "host",
-            "key": " Host",
+            "key": "󰌢 Host",
             "keyColor": "red"
         },
         {
@@ -43,49 +43,30 @@
             "keyColor": "red"
         },
         {
-            "type": "cpuusage",
-            "key": " CPU Usage",
-            "keyColor": "red"
-        },
-        {
             "type": "gpu",
-            "key": " GPU",
-            "keyColor": "yellow"
-        },
-        {
-            "type": "display",
-            "key": " Display",
+            "key": "󰢮 GPU",
             "keyColor": "yellow"
         },
         {
             "type": "memory",
-            "key": "󰟖 Memory",
-            "format": "{} / {} ({})",
+            "key": "󰍛 Memory",
+            "format": "{} ({})",
             "keyColor": "green"
         },
         {
             "type": "disk",
             "key": " Disk",
-            "format": "{} / {} ({})",
+            "format": "{} ({})",
             "keyColor": "blue"
         },
         {
             "type": "battery",
             "key": " Battery",
             "temp": true,
-            "format": "{4} {?12}({12} hours, {13} min remaining) {?}[{5}] - {6}",
+            "format": "{5} - {6}",
             "keyColor": "cyan"
         },
-        {
-            "type": "localip",
-            "key": " Local IP",
-            "keyColor": "red"
-        },
-        {
-            "type": "media",
-            "key": " Media",
-            "keyColor": "magenta"
-        },
+        "break",
         {
             "type": "colors",
             "symbol": "square"
